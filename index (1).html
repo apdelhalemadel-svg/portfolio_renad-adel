@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Renad Adel - Computer Science Student Portfolio">
+    <title>Renad Adel | Computer Science Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Cairo:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style (1).css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-mark">R</span>
+                <span class="logo-text">Renad<span>.</span></span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#about" class="nav-link" data-en="About" data-ar="نبذة">About</a></li>
+                <li><a href="#skills" class="nav-link" data-en="Skills" data-ar="المهارات">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-en="Projects" data-ar="المشاريع">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-en">عربي</span>
+                    <span class="lang-ar">EN</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" data-en="👋 Open to learning & collaboration" data-ar="👋 منفتحة على التعلّم والتعاون">
+                    <span class="available-dot"></span>
+                    <span data-en="Open to learning & collaboration" data-ar="منفتحة على التعلّم والتعاون">Open to learning & collaboration</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="hero-greeting" data-en="Hi, I'm" data-ar="أهلاً، أنا">Hi, I'm</span>
+                    <span class="hero-name">Renad Adel</span>
+                </h1>
+
+                <div class="hero-roles">
+                    <span class="role-pill" data-en="Student Faculty of Computer and Information" data-ar="طالبة في كلية حاسبات والمعلومات">Computer Science Student</span>
+                    <span class="role-divider">•</span>
+                    <span class="role-pill" data-en="Programmer" data-ar="مبرمجة">Programmer</span>
+                </div>
+
+                <p class="hero-description" data-en="Computer Science undergraduate student at the Faculty of Computers and Information. Passionate about programming, problem-solving, and building efficient software solutions while continuously learning and exploring new technologies." data-ar="  طالبة في كلية حاسبات والمعلومات في كلية الحاسبات والمعلومات. شغوفة بالبرمجة وحل المشكلات وبناء حلول برمجية فعّالة مع التعلّم المستمر واستكشاف التقنيات الجديدة.">
+                    Computer Science undergraduate student at the Faculty of Computers and Information. Passionate about programming, problem-solving, and building efficient software solutions while continuously learning and exploring new technologies.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span data-en="View My Work" data-ar="شاهد أعمالي">View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">
+                        <span data-en="Get in Touch" data-ar="تواصل معي">Get in Touch</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">FCI</span>
+                        <span class="stat-label" data-en="Faculty" data-ar="كلية">Faculty</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">9</span>
+                        <span class="stat-label" data-en="Core Skills" data-ar="مهارات">Core Skills</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label" data-en="Projects" data-ar="مشاريع">Projects</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="visual-glow"></div>
+                    <div class="visual-avatar">
+                        <img src="images/profile.jpg" alt="Renad Adel" class="avatar-img" onerror="this.style.display='none'; this.parentElement.querySelector('.avatar-text').style.display='block';">
+                        <span class="avatar-text" style="display:none;">RA</span>
+                    </div>
+                    <div class="floating-tag tag-1">
+                        <i class="fas fa-code"></i>
+                        <span>C++</span>
+                    </div>
+                    <div class="floating-tag tag-2">
+                        <i class="fas fa-sitemap"></i>
+                        <span data-en="Algorithms" data-ar="خوارزميات">Algorithms</span>
+                    </div>
+                    <div class="floating-tag tag-3">
+                        <i class="fas fa-database"></i>
+                        <span>SQL</span>
+                    </div>
+                    <div class="floating-tag tag-4">
+                        <i class="fas fa-cubes"></i>
+                        <span data-en="OOP" data-ar="كائنية">OOP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+            <span class="scroll-text" data-en="Scroll" data-ar="اسحب">Scroll</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="01 — About" data-ar="01 — نبذة">01 — About</span>
+                <h2 class="section-title" data-en="About Me" data-ar="نبذة عني">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-lead" data-en="I'm Renad Adel, a Student Faculty of Computer and Information at the Faculty of Computers and Information, passionate about programming and problem-solving." data-ar="أنا رنياد عادل، طالبة   في كلية الحاسبات والمعلومات، شغوفة بالبرمجة وحل المشكلات.">
+                        I'm Renad Adel, a Computer Science undergraduate student at the Faculty of Computers and Information, passionate about programming and problem-solving.
+                    </p>
+                    <p data-en="As a Student Faculty of Computer and Information, I'm building a strong foundation in C++, Object-Oriented Programming, Data Structures, Algorithms, and Database Systems. My academic journey is shaping my analytical thinking and problem-solving skills, allowing me to approach challenges with a structured mindset." data-ar="كطالبة في كلية حاسبات والمعلومات ، أبني أساسًا قويًا في لغة C++ والبرمجة الكائنية وهياكل البيانات والخوارزميات وأنظمة قواعد البيانات. رحلتي الأكاديمية تصوغ تفكيري التحليلي ومهاراتي في حل المشكلات، مما يتيح لي التعامل مع التحديات بعقلية منظمة.">
+                        As a Computer Science student, I'm building a strong foundation in C++, Object-Oriented Programming, Data Structures, Algorithms, and Database Systems. My academic journey is shaping my analytical thinking and problem-solving skills, allowing me to approach challenges with a structured mindset.
+                    </p>
+                    <p data-en="I enjoy turning complex problems into clean, efficient solutions through code. From writing modular programs to designing databases and exploring algorithms, I'm continuously improving my skills and contributing to projects that help me grow as a developer." data-ar="أستمتع بتحويل المشكلات المعقدة إلى حلول نظيفة وفعّالة عبر الكود. من كتابة برامج منظمة إلى تصميم قواعد البيانات واستكشاف الخوارزميات، أطوّر مهاراتي باستمرار وأساهم في مشاريع تساعدني على النمو كمطوّرة.">
+                        I enjoy turning complex problems into clean, efficient solutions through code. From writing modular programs to designing databases and exploring algorithms, I'm continuously improving my skills and contributing to projects that help me grow as a developer.
+                    </p>
+
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-user"></i>
+                            <div>
+                                <span class="info-label" data-en="Name" data-ar="الاسم">Name</span>
+                                <span class="info-value" data-en="Renad Adel" data-ar="رنياد عادل">Renad Adel</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <div>
+                                <span class="info-label" data-en="Field" data-ar="المجال">Field</span>
+                                <span class="info-value" data-en="programming" data-ar=" البرمجة">Computer Science</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span class="info-label" data-en="Education" data-ar="التعليم">Education</span>
+                                <span class="info-value" data-en="Faculty of Computers and Information" data-ar="كلية الحاسبات والمعلومات">Faculty of Computers and Information</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-user-graduate"></i>
+                            <div>
+                                <span class="info-label" data-en="Status" data-ar="الحالة">Status</span>
+                                <span class="info-value" data-en="Undergraduate Student" data-ar="طالبة جامعية">Undergraduate Student</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-aside">
+                    <div class="aside-card">
+                        <h3 data-en="What I Do" data-ar="ماذا أفعل">What I Do</h3>
+                        <ul class="aside-list">
+                            <li>
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <strong data-en="Programming" data-ar="البرمجة">Programming</strong>
+                                    <span data-en="Writing clean, efficient code in C++ and building modular programs" data-ar="كتابة كود نظيف وفعّال بلغة C++ وبناء برامج منظمة">Writing clean, efficient code in C++ and building modular programs</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-sitemap"></i>
+                                <div>
+                                    <strong data-en="Algorithms & Data Structures" data-ar="الخوارزميات وهياكل البيانات">Algorithms & Data Structures</strong>
+                                    <span data-en="Designing efficient algorithms and data structures for optimal performance" data-ar="تصميم خوارزميات وهياكل بيانات فعّالة لأداء أمثل">Designing efficient algorithms and data structures for optimal performance</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-database"></i>
+                                <div>
+                                    <strong data-en="Database Development" data-ar="تطوير قواعد البيانات">Database Development</strong>
+                                    <span data-en="Building structured databases using SQL and managing data efficiently" data-ar="بناء قواعد بيانات منظمة باستخدام SQL وإدارة البيانات بكفاءة">Building structured databases using SQL and managing data efficiently</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="02 — Skills" data-ar="02 — المهارات">02 — Skills</span>
+                <h2 class="section-title" data-en="My Skills" data-ar="مهاراتي">My Skills</h2>
+                <p class="section-subtitle" data-en="A strong foundation in programming, problem-solving, and software development" data-ar="أساس قوي في البرمجة وحل المشكلات وتطوير البرمجيات">A strong foundation in programming, problem-solving, and software development</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-cuttlefish"></i>
+                    </div>
+                    <h3 data-en="C++" data-ar="C++">C++</h3>
+                    <p data-en="Proficient in C++ programming, including memory management, pointers, the STL, and modern C++ features. Building robust applications with a focus on performance and clarity." data-ar="إتقان البرمجة بلغة C++، بما في ذلك إدارة الذاكرة والمؤشرات والمكتبة القياسية وميزات C++ الحديثة. بناء تطبيقات قوية مع التركيز على الأداء والوضوح.">
+                        Proficient in C++ programming, including memory management, pointers, the STL, and modern C++ features. Building robust applications with a focus on performance and clarity.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cubes"></i>
+                    </div>
+                    <h3 data-en="Object-Oriented Programming" data-ar="البرمجة الكائنية">Object-Oriented Programming</h3>
+                    <p data-en="Applying OOP principles — encapsulation, inheritance, polymorphism, and abstraction — to design clean, reusable, and maintainable code structures." data-ar="تطبيق مبادئ البرمجة الكائنية — التغليف والوراثة وتعدد الأشكال والتجريد — لتصميم هياكل كود نظيفة وقابلة لإعادة الاستخدام والصيانة.">
+                        Applying OOP principles — encapsulation, inheritance, polymorphism, and abstraction — to design clean, reusable, and maintainable code structures.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3 data-en="Data Structures" data-ar="هياكل البيانات">Data Structures</h3>
+                    <p data-en="Implementing and working with arrays, linked lists, stacks, queues, trees, and graphs to organize data efficiently and solve real-world problems." data-ar="تطبيق والعمل مع المصفوفات والقوائم المرتبطة والمكدسات والطوابير والأشجار والرسوم لتنظيم البيانات بكفاءة وحل المشكلات الواقعية.">
+                        Implementing and working with arrays, linked lists, stacks, queues, trees, and graphs to organize data efficiently and solve real-world problems.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-diagram-project"></i>
+                    </div>
+                    <h3 data-en="Algorithms" data-ar="الخوارزميات">Algorithms</h3>
+                    <p data-en="Designing and analyzing algorithms — sorting, searching, recursion, and dynamic programming — to optimize performance and solve computational problems." data-ar="تصميم وتحليل الخوارزميات — الفرز والبحث والاستدعاء الذاتي والبرمجة الديناميكية — لتحسين الأداء وحل المشكلات الحسابية.">
+                        Designing and analyzing algorithms — sorting, searching, recursion, and dynamic programming — to optimize performance and solve computational problems.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 data-en="Database Systems" data-ar="أنظمة قواعد البيانات">Database Systems</h3>
+                    <p data-en="Understanding relational database concepts, normalization, and database design. Building structured schemas that ensure data integrity and efficient retrieval." data-ar="فهم مفاهيم قواعد البيانات العلائقية والتطبيع وتصميم قواعد البيانات. بناء مخططات منظمة تضمن سلامة البيانات والاسترجاع الفعّال.">
+                        Understanding relational database concepts, normalization, and database design. Building structured schemas that ensure data integrity and efficient retrieval.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-table"></i>
+                    </div>
+                    <h3 data-en="SQL" data-ar="SQL">SQL</h3>
+                    <p data-en="Writing efficient SQL queries to retrieve, insert, update, and manage data. Comfortable with joins, subqueries, aggregations, and database optimization." data-ar="كتابة استعلامات SQL فعّالة لاسترجاع وإدخال وتحديث وإدارة البيانات. إتقان الصلات والاستعلامات الفرعية والتجميعات وتحسين قواعد البيانات.">
+                        Writing efficient SQL queries to retrieve, insert, update, and manage data. Comfortable with joins, subqueries, aggregations, and database optimization.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3 data-en="Problem Solving" data-ar="حل المشكلات">Problem Solving</h3>
+                    <p data-en="Breaking down complex problems into manageable steps and applying analytical thinking to design effective solutions. Practicing regularly on coding platforms to sharpen my skills." data-ar="تفكيك المشكلات المعقدة إلى خطوات قابلة للإدارة وتطبيق التفكير التحليلي لتصميم حلول فعّالة. التدريب المنتظم على منصات البرمجة لصقل مهاراتي.">
+                        Breaking down complex problems into manageable steps and applying analytical thinking to design effective solutions. Practicing regularly on coding platforms to sharpen my skills.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 data-en="Software Development Fundamentals" data-ar="أساسيات تطوير البرمجيات">Software Development Fundamentals</h3>
+                    <p data-en="Understanding the software development lifecycle — from requirements and design to implementation, testing, and maintenance. Building a strong foundation in software engineering principles." data-ar="فهم دورة حياة تطوير البرمجيات — من المتطلبات والتصميم إلى التنفيذ والاختبار والصيانة. بناء أساس قوي في مبادئ هندسة البرمجيات.">
+                        Understanding the software development lifecycle — from requirements and design to implementation, testing, and maintenance. Building a strong foundation in software engineering principles.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3 data-en="Git & GitHub" data-ar="Git و GitHub">Git & GitHub</h3>
+                    <p data-en="Using Git for version control to track changes, collaborate with teams, and manage codebases efficiently. Comfortable with branching, merging, and pull requests on GitHub." data-ar="استخدام Git للتحكم في الإصدارات لتتبع التغييرات والتعاون مع الفرق وإدارة قواعد الكود بكفاءة. إتقان التفريع والدمج وطلبات السحب على GitHub.">
+                        Using Git for version control to track changes, collaborate with teams, and manage codebases efficiently. Comfortable with branching, merging, and pull requests on GitHub.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="03 — Projects" data-ar="03 — المشاريع">03 — Projects</span>
+                <h2 class="section-title" data-en="Featured Work" data-ar="أعمال مختارة">Featured Work</h2>
+                <p class="section-subtitle" data-en="A selection of programming and database projects I've built — from concept to working code" data-ar="مجموعة من مشاريع البرمجة وقواعد البيانات التي قمت ببنائها — من الفكرة إلى كود يعمل">A selection of programming and database projects I've built — from concept to working code</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/project-1.jpeg" alt="Project 1" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-view" data-en="View Case Study" data-ar="عرض الدراسة">View Case Study</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span data-en="C++" data-ar="C++">C++</span>
+                            <span data-en="OOP" data-ar="برمجة كائنية">OOP</span>
+                        </div>
+                        <h3 data-en="Student Management System" data-ar="نظام إدارة الطلاب">Student Management System</h3>
+                        <p data-en="A console-based student management system built in C++ using OOP principles. Supports adding, searching, updating, and deleting student records with file handling for persistent storage." data-ar="نظام إدارة طلاب يعمل بالكونسول مبني بلغة C++ باستخدام مبادئ البرمجة الكائنية. يدعم إضافة وبحث وتحديث وحذف سجلات الطلاب مع معالجة الملفات للتخزين الدائم.">
+                            A console-based student management system built in C++ using OOP principles. Supports adding, searching, updating, and deleting student records with file handling for persistent storage.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/project-2.jpeg" alt="Project 2" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-view" data-en="View Case Study" data-ar="عرض الدراسة">View Case Study</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span data-en="Database" data-ar="قاعدة بيانات">Database</span>
+                            <span data-en="SQL" data-ar="SQL">SQL</span>
+                        </div>
+                        <h3 data-en="Library Database System" data-ar="نظام قاعدة بيانات المكتبة">Library Database System</h3>
+                        <p data-en="A relational database system for managing a library's books, members, and borrowing records. Designed with normalized tables, constraints, and optimized SQL queries for efficient data retrieval." data-ar="نظام قاعدة بيانات علائقية لإدارة كتب ومشتركين وسجلات استعارة المكتبة. مصمم بجداول مُطبّعة وقيود واستعلامات SQL محسّنة لاسترجاع فعّال للبيانات.">
+                            A relational database system for managing a library's books, members, and borrowing records. Designed with normalized tables, constraints, and optimized SQL queries for efficient data retrieval.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/project-3.jpeg" alt="Project 3" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-view" data-en="View Case Study" data-ar="عرض الدراسة">View Case Study</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span data-en="Data Structures" data-ar="هياكل بيانات">Data Structures</span>
+                            <span data-en="C++" data-ar="C++">C++</span>
+                        </div>
+                        <h3 data-en="Data Structures Visualizer" data-ar="مُصوّر هياكل البيانات">Data Structures Visualizer</h3>
+                        <p data-en="An educational tool that visualizes common data structures — linked lists, stacks, queues, and trees — helping students understand how operations work under the hood." data-ar="أداة تعليمية تُصوّر هياكل البيانات الشائعة — القوائم المرتبطة والمكدسات والطوابير والأشجار — مما يساعد الطلاب على فهم كيفية عمل العمليات في الخلفية.">
+                            An educational tool that visualizes common data structures — linked lists, stacks, queues, and trees — helping students understand how operations work under the hood.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/project-4.jpeg" alt="Project 4" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-view" data-en="View Case Study" data-ar="عرض الدراسة">View Case Study</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span data-en="Algorithms" data-ar="خوارزميات">Algorithms</span>
+                            <span data-en="Problem Solving" data-ar="حل مشكلات">Problem Solving</span>
+                        </div>
+                        <h3 data-en="Algorithm Visualizer" data-ar="مُصوّر الخوارزميات">Algorithm Visualizer</h3>
+                        <p data-en="An interactive visualizer for sorting and searching algorithms, demonstrating step-by-step execution to make algorithmic thinking more accessible and intuitive for learners." data-ar="أداة تفاعلية لتصوير خوارزميات الفرز والبحث، توضح التنفيذ خطوة بخطوة لجعل التفكير الخوارزمي أكثر سهولة وبديهية للمتعلمين.">
+                            An interactive visualizer for sorting and searching algorithms, demonstrating step-by-step execution to make algorithmic thinking more accessible and intuitive for learners.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-cta">
+                <span class="section-tag" data-en="04 — Contact" data-ar="04 — تواصل">04 — Contact</span>
+                <h2 class="contact-title" data-en="Let's build something great together." data-ar="دعنا نبني شيئًا رائعًا معًا.">Let's build something great together.</h2>
+                <p class="contact-text" data-en="Have a project in mind or just want to say hi? My inbox is always open. I'll get back to you as soon as I can." data-ar="لديك مشروع في ذهنك أو تريد فقط إلقاء التحية؟ صندوق بريدي دائمًا مفتوح. سأرد عليك في أقرب وقت ممكن.">
+                    Have a project in mind or just want to say hi? My inbox is always open. I'll get back to you as soon as I can.
+                </p>
+
+                <a href="mailto:renadadel@example.com" class="btn btn-primary btn-lg">
+                    <i class="fas fa-envelope"></i>
+                    <span data-en="Say Hello" data-ar="قل مرحبًا">Say Hello</span>
+                </a>
+
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-mark">R</span>
+                    <span class="logo-text">Renad<span>.</span></span>
+                </a>
+                <p data-en="Computer Science student passionate about programming, problem-solving, and building efficient software solutions." data-ar="طالبة علوم حاسب شغوفة بالبرمجة وحل المشكلات وبناء حلول برمجية فعّالة.">
+                    Computer Science student passionate about programming, problem-solving, and building efficient software solutions.
+                </p>
+            </div>
+
+            <div class="footer-nav">
+                <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+                <a href="#about" data-en="About" data-ar="نبذة">About</a>
+                <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+                <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+                <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4 data-en="Get in Touch" data-ar="ابق على تواصل">Get in Touch</h4>
+                <a href="mailto:renadadel@example.com" class="footer-link">
+                    <i class="fas fa-envelope"></i> renadadel@example.com
+                </a>
+                <a href="#" class="footer-link">
+                    <i class="fas fa-graduation-cap"></i> <span data-en="Faculty of Computers and Information" data-ar="كلية الحاسبات والمعلومات">Faculty of Computers and Information</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Renad Adel. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+            <p data-en="Designed & Built with ❤️" data-ar="صُمم وبُني بكل ❤️">Designed & Built with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="./script (1).js"></script>
+</body>
+</html>
